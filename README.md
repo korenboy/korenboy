@@ -8,7 +8,7 @@ First-year Computer Science student at Afeka College, and a full-stack and mobil
 A party game for friends where one player is the spy and everyone else has to find them. Live on the App Store, in Hebrew and English. [Source code](https://github.com/korenboy/mole)
 
 **[Kuvert – Envelope Budget](https://apps.apple.com/il/app/kuvert-envelope-budget/id6833088036)**
-An iOS budgeting app built around the envelope method. Live on the App Store.
+An iOS budgeting app built around the envelope method. Live on the App Store. [Source code](https://github.com/korenboy/kuvert-envelope-budget)
 
 ## Tech stack
 
