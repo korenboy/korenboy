@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Koren 👋
 
-<!--
-**korenboy/korenboy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Computer Science student at Afeka College, and a full-stack and mobile developer based in Israel. I build and ship apps end to end: from the React Native client to the backend and the App Store release.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Mole – Find the Spy](https://apps.apple.com/il/app/mole-find-the-spy/id6836783434)**
+A party game for friends where one player is the spy and everyone else has to find them. Live on the App Store, in Hebrew and English.
+
+**[Kuvert – Envelope Budget](https://apps.apple.com/il/app/kuvert-envelope-budget/id6833088036)**
+An iOS budgeting app built around the envelope method. Live on the App Store.
+
+## Tech stack
+
+- **Languages:** TypeScript, JavaScript
+- **Mobile:** React Native, Expo, NativeWind
+- **Backend and cloud:** Firebase (Firestore, Cloud Functions), Cloudflare Workers, Node.js
+- **Web:** Vite
+- **Tools:** Git, GitHub, EAS
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/%D7%A7%D7%95%D7%A8%D7%9F-%D7%91%D7%95%D7%99%D7%A8%D7%A1%D7%A7%D7%99-21a375443)
