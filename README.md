@@ -13,10 +13,9 @@ An iOS budgeting app built around the envelope method. Live on the App Store. [S
 ## Tech stack
 
 - **Languages:** TypeScript, JavaScript
-- **Mobile:** React Native, Expo, NativeWind
-- **Backend and cloud:** Firebase (Firestore, Cloud Functions), Cloudflare Workers, Node.js
-- **Web:** Vite
-- **Tools:** Git, GitHub, EAS
+- **Mobile:** React Native, Expo (Expo Router), NativeWind
+- **Data and services:** SQLite, Firebase (Crashlytics), PostHog, Sentry
+- **Tools:** Git, GitHub, EAS, Jest
 
 ## Contact
 
